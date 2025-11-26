@@ -4,6 +4,40 @@ A continuación, se describen las tareas que debes realizar en el framework Lara
 
 ---
 
+### **Guía de Inicio**
+
+Este proyecto ya ha sido configurado con las correcciones necesarias.
+
+**1. Requisitos previos:**
+- PHP >= 8.1
+- Composer
+- MySQL
+
+**2. Ejecución:**
+Para iniciar el servidor de desarrollo, ejecuta:
+```bash
+php artisan serve
+```
+El servidor estará disponible en: [http://127.0.0.1:8000](http://127.0.0.1:8000)
+
+**Nota:** Si tienes problemas con `php artisan serve`, puedes usar el servidor integrado de PHP directamente:
+```bash
+php -S localhost:8000 -t public
+```
+
+**3. Verificación:**
+Para ejecutar las pruebas automatizadas y verificar el funcionamiento:
+```bash
+php artisan test
+```
+
+Para verificar específicamente el CRUD de Entidades:
+```bash
+php artisan test tests/Feature/EntidadCrudTest.php
+```
+
+---
+
 ### **Tareas a realizar**  
 
 1. **Configuración inicial:**  
@@ -29,6 +63,29 @@ A continuación, se describen las tareas que debes realizar en el framework Lara
 6. **Migración de Contactos:**  
    - Crea una migración para agregar un campo `identificacion` obligatorio en la tabla `contactos`.  
    - Asegúrate de que el campo `identificacion` sea único y obligatorio para la creación y edición de contactos.  
+
+---
+
+---
+
+### **Documentación de la API**
+
+A continuación se listan los endpoints disponibles en la API:
+
+**URL Base:** `http://localhost:8000/api`
+**Entidades**
+- `GET /api/entidades` - Listar todas las entidades.
+- `POST /api/entidades` - Crear una nueva entidad.
+- `GET /api/entidades/{id}` - Obtener una entidad específica.
+- `PUT /api/entidades/{id}` - Actualizar una entidad.
+- `DELETE /api/entidades/{id}` - Eliminar una entidad.
+
+**Contactos**
+- `GET /api/contactos` - Listar todos los contactos.
+- `POST /api/contactos` - Crear un nuevo contacto.
+- `GET /api/contactos/{id}` - Obtener un contacto específico.
+- `PUT /api/contactos/{id}` - Actualizar un contacto.
+- `DELETE /api/contactos/{id}` - Eliminar un contacto.
 
 ---
 
